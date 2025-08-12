@@ -38,6 +38,7 @@ nav{
 
 #aside{
     background-color: lime;
+    grid-area: aside;
 }
 #article{
     background-color: fuchsia;
@@ -45,6 +46,6 @@ nav{
 }
 
 footer{
-    background-color: orange;
+    background-color: rgb(162, 212, 22);
     grid-area: footer;
 }
